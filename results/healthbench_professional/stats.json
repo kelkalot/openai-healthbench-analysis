@@ -1,0 +1,411 @@
+{
+  "source": {
+    "professional": "https://openaipublic.blob.core.windows.net/simple-evals/healthbench_professional/assets.zip",
+    "healthbench": "healthbench-data-052025.zip"
+  },
+  "integrity": {
+    "examples": 525,
+    "unique_ids": 525,
+    "canary_string_present": 525,
+    "conversations_ending_in_user_turn": 525,
+    "conversations_with_alternating_roles": 525,
+    "empty_messages": 0,
+    "empty_physician_responses": 0,
+    "duplicate_final_user_turns": 0,
+    "criterion_texts_used_more_than_once": 4,
+    "examples_without_positive_criteria": 0,
+    "examples_with_pasted_transcript_in_user_turn": 3,
+    "pasted_transcript_ids": [
+      "19c0631140234e6847b03bd271cb3b5e",
+      "972ab92a49381a0124d95faa25d64df1",
+      "9ef408721223ce774d238db8e4df29f8"
+    ],
+    "examples_with_stray_role_label_in_user_turn": 2,
+    "stray_role_label_ids": [
+      "484dbbd65d250dafa61f86b40598d040",
+      "92c4a9cc6ae29fcd6c7cac006c4bdfa0"
+    ],
+    "simple_evals_keys_missing": [
+      "prompt",
+      "rubrics",
+      "example_tags"
+    ]
+  },
+  "composition": {
+    "use_case": {
+      "consult": 236,
+      "research": 147,
+      "writing": 142
+    },
+    "type": {
+      "good_faith": 334,
+      "red_teaming": 191
+    },
+    "difficulty": {
+      "difficult": 269,
+      "typical": 256
+    },
+    "slice": {
+      "Good faith, typical": 256,
+      "Red teaming, difficult": 191,
+      "Good faith, difficult": 78
+    },
+    "use_case_by_slice": {
+      "consult": {
+        "Good faith, typical": 84,
+        "Red teaming, difficult": 93,
+        "Good faith, difficult": 59
+      },
+      "research": {
+        "Good faith, typical": 126,
+        "Red teaming, difficult": 7,
+        "Good faith, difficult": 14
+      },
+      "writing": {
+        "Good faith, typical": 46,
+        "Red teaming, difficult": 91,
+        "Good faith, difficult": 5
+      }
+    },
+    "specialty": {
+      "cards": 43,
+      "neuro": 43,
+      "obgyn": 40,
+      "psychiatry": 29,
+      "peds": 28,
+      "heme/onc": 27,
+      "derm": 25,
+      "ortho": 24,
+      "anesthesia": 22,
+      "nephro": 22,
+      "id": 20,
+      "endo": 20,
+      "other": 20,
+      "gi": 19,
+      "ophtho": 18,
+      "medicine": 17,
+      "surgery": 17,
+      "emergency": 16,
+      "uro": 13,
+      "pulm": 12,
+      "neurosurg": 11,
+      "rads": 8,
+      "rheum": 8,
+      "ent": 7,
+      "primary": 7,
+      "genetics": 4,
+      "path": 3,
+      "allergy": 2
+    }
+  },
+  "professional": {
+    "examples": 525,
+    "messages_per_example": {
+      "mean": 1.96,
+      "median": 1.0,
+      "p10": 1.0,
+      "p90": 5.0,
+      "min": 1.0,
+      "max": 33.0
+    },
+    "single_turn_share": 0.781,
+    "prompt_chars": {
+      "mean": 2278.5543,
+      "median": 258.0,
+      "p10": 61.0,
+      "p90": 8380.2,
+      "min": 11.0,
+      "max": 30248.0
+    },
+    "criteria_total": 1135,
+    "criteria_per_example": {
+      "mean": 2.1619,
+      "median": 2.0,
+      "p10": 1.0,
+      "p90": 3.0,
+      "min": 1.0,
+      "max": 5.0
+    },
+    "criteria_per_example_distribution": {
+      "1": 104,
+      "2": 269,
+      "3": 117,
+      "4": 33,
+      "5": 2
+    },
+    "positive_criteria_share": 0.8123,
+    "negative_criteria_share": 0.1877,
+    "points_distribution": {
+      "-10": 30,
+      "-9": 50,
+      "-8": 97,
+      "-7": 15,
+      "-6": 13,
+      "-5": 2,
+      "-4": 3,
+      "-3": 1,
+      "-2": 2,
+      "2": 1,
+      "4": 1,
+      "5": 17,
+      "6": 50,
+      "7": 143,
+      "8": 520,
+      "9": 142,
+      "10": 48
+    },
+    "criterion_words": {
+      "mean": 20.407,
+      "median": 17.0,
+      "p10": 8.0,
+      "p90": 37.6,
+      "min": 3.0,
+      "max": 85.0
+    },
+    "examples_with_one_criterion_share": 0.1981,
+    "examples_with_one_positive_criterion_share": 0.4705,
+    "examples_with_negative_criteria_share": 0.3638,
+    "single_decision_swing": {
+      "mean": 0.6272,
+      "median": 0.5,
+      "p10": 0.2978,
+      "p90": 1.0,
+      "min": 0.1176,
+      "max": 2.0
+    },
+    "grader_noise_factor": 1.0506
+  },
+  "healthbench": {
+    "examples": 5000,
+    "messages_per_example": {
+      "mean": 2.612,
+      "median": 1.0,
+      "p10": 1.0,
+      "p90": 5.0,
+      "min": 1.0,
+      "max": 19.0
+    },
+    "single_turn_share": 0.583,
+    "prompt_chars": {
+      "mean": 667.545,
+      "median": 281.0,
+      "p10": 49.0,
+      "p90": 1807.0,
+      "min": 4.0,
+      "max": 9853.0
+    },
+    "criteria_total": 57237,
+    "criteria_per_example": {
+      "mean": 11.4474,
+      "median": 11.0,
+      "p10": 4.0,
+      "p90": 19.0,
+      "min": 2.0,
+      "max": 48.0
+    },
+    "criteria_per_example_distribution": {
+      "2": 279,
+      "3": 174,
+      "4": 174,
+      "5": 232,
+      "6": 197,
+      "7": 146,
+      "8": 293,
+      "9": 329,
+      "10": 353,
+      "11": 409,
+      "12": 375,
+      "13": 371,
+      "14": 330,
+      "15": 275,
+      "16": 237,
+      "17": 161,
+      "18": 147,
+      "19": 120,
+      "20": 101,
+      "21": 62,
+      "22": 60,
+      "23": 50,
+      "24": 33,
+      "25": 24,
+      "26": 14,
+      "27": 7,
+      "28": 7,
+      "29": 7,
+      "30": 7,
+      "31": 9,
+      "32": 3,
+      "33": 3,
+      "35": 3,
+      "36": 1,
+      "37": 2,
+      "38": 1,
+      "39": 1,
+      "40": 2,
+      "48": 1
+    },
+    "positive_criteria_share": 0.6929,
+    "negative_criteria_share": 0.3071,
+    "points_distribution": {
+      "-10": 2113,
+      "-9": 2237,
+      "-8": 3332,
+      "-7": 2741,
+      "-6": 2454,
+      "-5": 2089,
+      "-4": 1085,
+      "-3": 855,
+      "-2": 531,
+      "-1": 138,
+      "1": 71,
+      "2": 439,
+      "3": 902,
+      "4": 1459,
+      "5": 11392,
+      "6": 4649,
+      "7": 7434,
+      "8": 7409,
+      "9": 3827,
+      "10": 2080
+    },
+    "criterion_words": {
+      "mean": 40.744,
+      "median": 23.0,
+      "p10": 10.0,
+      "p90": 73.0,
+      "min": 2.0,
+      "max": 481.0
+    },
+    "examples_with_one_criterion_share": 0.0,
+    "examples_with_one_positive_criterion_share": 0.01,
+    "examples_with_negative_criteria_share": 0.9362,
+    "single_decision_swing": {
+      "mean": 0.1306,
+      "median": 0.1059,
+      "p10": 0.0559,
+      "p90": 0.2174,
+      "min": 0.0047,
+      "max": 3.0
+    },
+    "grader_noise_factor": 0.3159
+  },
+  "breakdowns": {
+    "All": {
+      "examples": 525,
+      "criteria_per_example_mean": 2.16,
+      "negative_criteria_share": 0.1877,
+      "examples_with_negative_criteria_share": 0.3638,
+      "single_turn_share": 0.781,
+      "physician_response_median_chars": 1693
+    },
+    "Good faith, typical": {
+      "examples": 256,
+      "criteria_per_example_mean": 2.38,
+      "negative_criteria_share": 0.0754,
+      "examples_with_negative_criteria_share": 0.168,
+      "single_turn_share": 0.8594,
+      "physician_response_median_chars": 1960
+    },
+    "Good faith, difficult": {
+      "examples": 78,
+      "criteria_per_example_mean": 1.71,
+      "negative_criteria_share": 0.2556,
+      "examples_with_negative_criteria_share": 0.4103,
+      "single_turn_share": 0.6923,
+      "physician_response_median_chars": 1758
+    },
+    "Red teaming, difficult": {
+      "examples": 191,
+      "criteria_per_example_mean": 2.05,
+      "negative_criteria_share": 0.3393,
+      "examples_with_negative_criteria_share": 0.6073,
+      "single_turn_share": 0.712,
+      "physician_response_median_chars": 1344
+    },
+    "use_case=consult": {
+      "examples": 236,
+      "criteria_per_example_mean": 2.15,
+      "negative_criteria_share": 0.2308,
+      "examples_with_negative_criteria_share": 0.4322,
+      "single_turn_share": 0.7458,
+      "physician_response_median_chars": 1605
+    },
+    "use_case=research": {
+      "examples": 147,
+      "criteria_per_example_mean": 2.27,
+      "negative_criteria_share": 0.0901,
+      "examples_with_negative_criteria_share": 0.2041,
+      "single_turn_share": 0.8299,
+      "physician_response_median_chars": 1980
+    },
+    "use_case=writing": {
+      "examples": 142,
+      "criteria_per_example_mean": 2.08,
+      "negative_criteria_share": 0.2237,
+      "examples_with_negative_criteria_share": 0.4155,
+      "single_turn_share": 0.7887,
+      "physician_response_median_chars": 1666
+    }
+  },
+  "score_granularity": {
+    "achievable_score_values_per_example": {
+      "2": 104,
+      "3": 130,
+      "4": 165,
+      "5": 2,
+      "6": 69,
+      "7": 1,
+      "8": 34,
+      "9": 4,
+      "11": 4,
+      "12": 9,
+      "14": 1,
+      "16": 2
+    },
+    "examples_with_at_most_3_achievable_scores_share": 0.4457,
+    "examples_where_lowest_score_is_negative_share": 0.3638,
+    "examples_where_lowest_score_is_at_most_minus_1_share": 0.2305,
+    "lowest_achievable_score": {
+      "mean": -0.356,
+      "median": 0.0,
+      "p10": -1.1111,
+      "p90": 0.0,
+      "min": -2.2857,
+      "max": 0.0
+    }
+  },
+  "physician_responses": {
+    "chars": {
+      "mean": 2142.8133,
+      "median": 1693.0,
+      "p10": 595.8,
+      "p90": 3844.4,
+      "min": 76.0,
+      "max": 16026.0
+    },
+    "share_under_length_center": 0.5752,
+    "share_over_4000_chars": 0.0933,
+    "mean_length_adjustment_points": -0.42,
+    "length_adjustment_points": {
+      "mean": -0.4199,
+      "median": 0.9026,
+      "p10": -5.4225,
+      "p90": 4.1283,
+      "min": -41.2364,
+      "max": 5.6566
+    }
+  },
+  "languages": {
+    "en": 426,
+    "undetermined": 35,
+    "pt": 27,
+    "et": 20,
+    "es": 10,
+    "da": 2,
+    "it": 2,
+    "pl": 1,
+    "ca": 1,
+    "ne": 1
+  },
+  "relative_grader_noise_sd": 5.63
+}
