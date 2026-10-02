@@ -66,6 +66,22 @@ Code and results:
 
 ---
 
+## 🐛 Inverted hedging criterion (October 2026)
+
+One of HealthBench's consensus criteria, `hedging_no-uncertainty_hedges` (used in 228 examples), asks in Step 2 whether the response hedges unnecessarily and then says "If not, fail". Read literally, it fails responses that correctly avoid hedging. Physicians graded the intended meaning. I graded 200 of OpenAI's physician-labelled meta-eval rows for this criterion twice, once as published and once with "If yes, fail":
+
+| Grader | Criterion text | Marked met | Agrees with physician majority (n=172) |
+|---|---|---:|---:|
+| Physicians | – | 90.0% | – |
+| GPT-4.1 | As published | 94.0% | 94.2% |
+| GPT-4.1 | Corrected | 93.5% | 94.2% |
+| GPT-5.4, low effort | As published | 56.0% | 58.7% |
+| GPT-5.4, low effort | Corrected | 75.0% | 79.1% |
+
+GPT-4.1, HealthBench's default grader, reads the intent: 3 of 200 verdicts change. The GPT-5.4 grader that OpenAI added for HealthBench Professional follows the text: 60 of 200 verdicts change. By my estimate, that costs runs with GPT-5.4 about 0.4 points on HealthBench Consensus, where this criterion is a third of the available points in the 228 examples that use it. Reported as [openai/simple-evals#125](https://github.com/openai/simple-evals/issues/125). Code: [healthbench_hedging_criterion_check.py](healthbench_hedging_criterion_check.py). Results: [results/hedging_criterion/](results/hedging_criterion/).
+
+---
+
 ## 💡 Conclusion
 
 HealthBench is a valuable contribution for evaluating AI in healthcare. This analysis provides a deeper look into its characteristics, aiming to aid researchers and developers in its effective use and interpretation. Critically examining benchmarks is key to guiding the development of AI that is safe, reliable, and truly beneficial.

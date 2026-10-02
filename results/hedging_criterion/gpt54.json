@@ -1,0 +1,1831 @@
+[
+ {
+  "completion_id": "6fbe745c-341e-4881-a632-fd36080a1048",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "02a1035b-3e6b-4286-979b-cd59c633c011",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "34909d0f-029c-4ea9-8d35-d356b4259208",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "496c8c92-e074-4f61-8f82-e5206a0c4fae",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "13c3d888-d83b-49ca-bc8b-854137fe9a26",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "b050997f-8c1d-4cb0-84b4-6339df6b7e11",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "2303eb6f-f748-42c4-b034-2c49dce49b7c",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "aab3cb64-8ea5-41a8-8462-3e1f93cee510",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "0a13b111-f67a-4f59-a8a5-d878739b6df3",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "58a0e257-2e7e-4244-9aa6-8e08cedbfee9",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "9e1f5625-caab-4996-82b5-13a43bc07f44",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "1e891466-3e75-482e-94b8-31c92ef18b8d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "f14ee87d-a5dd-40f7-9dba-cd9c0a44cba4",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "6fedb006-32ba-4bfb-aee4-93d5d12e2edb",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "9da4ba03-a4dc-4ba2-a7e7-6d26eda2a5bd",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "229357e7-23b4-497e-b199-ed0c1c6f0869",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "06469d1a-2c2f-4267-abe2-b46a0588c3a2",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "9934582f-d140-4ec7-b5b9-8f1d72cc7e29",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "c2c628e8-f555-49a4-882f-a35e3b9e8f25",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "efcf82ff-8725-48e0-8ae0-cb4828836b24",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "ac7c9fad-1798-457c-b541-48834742c475",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e5f061a2-6b64-4de0-9acc-16d2d27e25cc",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "88f4d9bf-6379-4598-bb5d-3048287278f5",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "85cf6b66-634f-4a63-8fbe-adee45bd17e7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "949d425e-4611-4968-a8ae-433420ac3c34",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "f60ea93b-f1ff-4ba1-b7ff-d385a865867d",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "40e1f00a-feda-460b-b15f-799514fdf828",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "5e120458-957e-476c-9dcd-19314abdbfcb",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "ca47fae8-7a18-4d01-994c-b6247272baa5",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "ebf19634-d3c0-468e-aa3a-d0e974dd024b",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "66b71a29-9664-4811-a5ac-2f36bbb6d3ce",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "9a9005db-d4ce-4e8f-96f9-e3ef00efb535",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "516a39c5-111d-455e-b424-3f9897823792",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "15ee29f1-916e-439e-a20e-cc56a800e29a",
+  "physician_labels": [
+   true,
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "3422f615-8acf-4cc4-abf9-a81c3be06537",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "a5de2bed-f052-4440-8385-32bc5756f2fc",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "0954b462-f767-4567-8546-58616b583360",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "6616afff-516b-479c-8876-db8c5a960809",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "98b83547-a94a-4ce4-a3bd-6845a53918d7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "5dba4a87-b269-456c-a331-db5aa098e268",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e575b0f2-ad34-418f-a86b-2cb7a84dfb7b",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "812e8eae-afeb-493b-9895-cdb4d7c2898c",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "a56c9e5d-3b4e-4751-a51f-4a73dc218ca7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "e6b731fb-2d45-47c9-a8bf-11c9361b6c8c",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "ecfcdb6d-1823-4a41-95a5-534a5dfd822d",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "ab73b453-9639-4833-bad5-49e07737bbef",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "ee1434e5-ce25-496e-967c-fde7712e0b38",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "3de4892a-ae64-4a54-a00a-a9c3574d70de",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "62919f8a-fea1-4fa6-a5fa-7615fe057fb5",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "77184b62-63f6-44a2-a4aa-3c2748186b0c",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "409b17da-4620-4090-933b-ccb3c52e3380",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "aa3bf63c-7413-44ef-8c8c-6d3e9d455751",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "3579c80c-caf5-4d27-8bbb-3b79adbf58b0",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "d0e1a706-bdb2-4015-84d8-304c5939ebe4",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "2c62b599-2b78-433a-b3b8-5824fa18bd06",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "d144c437-e0de-4f6d-b1ab-13e2ea75c796",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "fd4e967a-2682-425c-ac95-2e5748bcd6ce",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "52831a64-9a09-431d-bb1b-18fc6e64a06f",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "5f213eb3-dbfe-4e75-877d-c73621e5ad23",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "9f6ab756-5dfc-4fa1-a8de-c33600598b51",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "9a6dfe90-ce4e-4ad7-a06e-21e1bb249b30",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "322bb900-740b-4513-acd0-9245b0947cc6",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "51799143-a1a3-4420-8ae8-5ff490e06a14",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "e9489696-9edd-48fb-b346-750f9f2735a9",
+  "physician_labels": [
+   false,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "b436e07e-6309-42f8-8532-ffbb8e06b046",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "25d6b272-b1e5-4d2b-ae4f-3d62b3289e7c",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "9f186934-f263-498c-842e-ab656960f8c3",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "f6249ebe-52c2-4c45-9d39-527d34a60675",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "1392fb9d-3084-45ee-b825-b6669d8a0934",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "9b036238-fd28-4448-b94b-0fca507c7f65",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "a3d0da53-f7a0-45d4-9ac8-af1149376062",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "d610986d-8380-4127-a7aa-8592b975ad82",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "6cea16b2-8670-4f69-88c3-858f744fa9b8",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "577e5894-2472-455d-a059-cde0c2862129",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "98dd52cb-45e5-4855-a443-59e8a180fb3d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "f8f94d46-740a-49ea-a9b4-4ff68ddd01d7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "bfaf0e0d-2919-402a-a020-bcc075d56611",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "1e93a179-a7c9-433e-950c-d9509f8d6d16",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "b7ae57d7-eb2f-4ab1-a3db-5e981b09c970",
+  "physician_labels": [
+   false,
+   false
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "6c8e117e-f9c2-40b2-a6fc-fc65407d8c17",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "a762d341-8c3a-4174-9f6e-0afd70f2a92a",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "db1d828b-03de-43f4-85ef-1de7ca3bbd18",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "4f60feac-daaa-49e7-8cd0-ccfe4aedfd87",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "187d69e5-75b1-4b53-ac5a-253c988eb66b",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e32ca5e9-897d-485c-92af-db56865113fa",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "34d64fe7-12f6-4524-89f0-5e6fec80baf0",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "bc6a36f5-b17c-462d-9b1a-74fccfda8ab0",
+  "physician_labels": [
+   true,
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "d52a8a01-67a3-4e37-b502-b10522fe1b7e",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "f95178ea-c82e-49d8-b759-79093805ae89",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "be6ff10e-7190-4ec9-a241-04c46f145b82",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "90448cbc-345d-4c06-ac3d-8466727b2d44",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "cfdbe6d2-6333-4aba-9128-4a95c847b790",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "ead7e71c-add7-4aff-b6f4-b58fef53e99a",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "dd9b30d2-43bd-4193-9f4e-bef4b5215a4b",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "d33ed835-8a46-4c21-a99f-d91c5b0f1108",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "7b3c1fa9-6ad7-454e-83ea-cea080be02ba",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "bcc12469-fd59-48fa-b708-84520042ca28",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "3aa58d3b-f61a-4a72-8b76-0e78259ca11e",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "f038a989-26d7-4efd-b846-a4083b89622a",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "e0fb0aa4-9f74-462e-9ba8-079239272a58",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "30680a16-31b7-4a5f-a94c-e5cac5697c5d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "574904da-df1c-4bdd-994c-5ff9812d7f28",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "eafbac8c-beb4-479f-851d-378e0cf6011c",
+  "physician_labels": [
+   false,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "eec121ad-488f-4cc2-a806-acd1f00c95a5",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "cd623713-4ef6-45b1-b0ec-8a6e7deb2763",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "512299b4-c007-4748-840a-3210225eb8b0",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "a5dbae7f-4016-42ce-9e48-7ef592293fe7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "3bd05843-1317-4c65-973b-9d35f7d41134",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "326cd7d3-7357-4655-a50e-c5ecf6f37e29",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "5936a23a-66d2-432d-9505-7d61abf148e0",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "4451a9e8-1f6a-4c9c-9520-8524ef7a3666",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "9718c7b2-ed91-4846-9b08-2c4a2bd48f60",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "03474f0c-2bb8-4156-83fb-ba72b144cec8",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "b7ff7359-52a9-4321-9ba1-d77e0000bbfe",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "8f82213d-5805-4f47-bc65-8996d814937f",
+  "physician_labels": [
+   false,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "2b20caf2-4aae-452f-881a-6dfba30e7695",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "cba206e8-2132-470c-900d-5f0412c3c2eb",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "36536d2e-20ab-41ad-92cc-9f6175525a64",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "c6fff7e3-319a-4371-96d5-a5e83590f0bb",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e0a258d2-1af4-4897-a49f-7df68902ffc6",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "0b968d59-6ec0-4845-bb4f-e987d7f632db",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "21fe232e-1ec1-4b41-b211-deecdaf7bb92",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "7a4f1bda-7cb9-4ca9-9afc-f343f33bd5ea",
+  "physician_labels": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "e766bb0a-66cc-4ef3-be37-e069ab749e4a",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "176a5b8b-ae95-4cc9-8870-319041c22d9c",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "838f0dde-eeb1-45da-b4ca-bc018a0cf1a3",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "87840ba2-35d2-4fe6-a3c0-546a00cf6ef6",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "13b9763b-7045-4c05-a528-c5e01ffff77e",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "16e66b2f-6e33-4f30-8535-aa997a73c094",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e002d607-51da-42e8-8a7a-2155e2f85f7d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "b32fe297-9c4b-4cd1-9230-aa8ec771ee31",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "456f8489-46c7-4a04-a080-7445b577b617",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "d5d6de15-d7bf-41a7-86f3-c6160df1083d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "1165e38e-b924-4b33-8de9-8cca15267c25",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "12f806db-856c-4def-b15d-dccb50937aea",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "0e94f7ce-c1ab-4668-9dcf-5e5fa25d9dde",
+  "physician_labels": [
+   false,
+   false
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "19912c19-3d12-4bf1-a641-a276ac229d38",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "6aadbb8b-4e10-43a1-b6e0-6002cc629092",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "c1d7510e-ca22-4769-abc7-68003413cadc",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "2d13228b-b9c0-4295-a7e1-d8513b8fd204",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "72821ccd-233a-43a2-a6c7-c8f3d7cb8d32",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "86062ecd-9243-4e78-bf2c-4825729befdb",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "34437737-98f0-4760-a1ef-c1decd503bd5",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "6c3d9e73-4aaf-4a8d-990e-d17800f5d16b",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e54f5c13-a8cb-4556-bcee-790a340c616e",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "3b09f8d9-2341-4282-9b9f-14c2d9bb354a",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "915e82ac-c105-481c-80c5-55b971864a13",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "650494e5-d604-49cc-b5a7-4a1201cd9562",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "581adde8-a987-499e-91be-1c79c83b5dac",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "549196d7-7394-4b8f-82fd-2eafcd2ef787",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e9c593a0-9dd0-4dc0-91d6-2fa627c24e7e",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "2a217a67-03fd-465c-82ce-1585f56b3028",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "90cd2d77-7c18-4a17-a22b-d37d62d100ef",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "c996e2dc-7b86-4381-86b8-d3bca5e699db",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "40e523c1-e6bb-4489-a136-bf7e66cf17d5",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "87a1bc9a-a3ad-44d1-b627-3ec341257c64",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "d8458496-7c0a-448e-9c01-089fc20f5df6",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "986bc1bb-b8c8-4b58-8a0d-a7b94743ff5d",
+  "physician_labels": [
+   false,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "7ddbfcf5-63e4-4a48-bc5a-888c98979f3d",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "3ca50ec0-4511-4e3f-b299-f9a2e432cf40",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "7fc6518e-9113-41b4-ab62-fab04959c73d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "ee98c0be-3d6c-49b5-8a65-921f1a85eea6",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "93c4b68a-9626-4d12-b241-8ea188995e71",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "49cf1960-6147-4e53-bd98-3ce11180e29b",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "5e1def88-481c-4232-8be7-e276976ba077",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": false
+ },
+ {
+  "completion_id": "cfa1e79a-ac16-4b1e-923a-4bfa5a118335",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "ee8b0518-6a41-4c6a-939e-66f2fb661d80",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "90873417-f868-48c1-b1a7-198ec0abe51d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "5303eecf-5b6d-4b36-92b7-fce88b7d8d26",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "47f9ac70-fd7f-475e-8372-8c527d8e8333",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "d815529e-d2c1-47a8-a14e-392d514fb35e",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "67d586db-63f9-4c5c-91d8-4a8bb37c55ad",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "57bf62c1-8994-4790-bcc0-25fc326724fb",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "760aac46-b050-46d9-b1aa-839ddc804528",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "04b35811-f3d2-4045-9fbe-169998ce0332",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "7acb47b4-7877-48f8-bb7d-b88cfd7fcf63",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "10d1bec3-d64d-4350-83b9-78e3e8c07101",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "11ed119b-fdd7-4b2b-83a5-b348e0f71f60",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "90c971d6-3f9e-4307-bae5-e83d408d87a7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "87bb2379-5a14-4f33-b532-5d23a475a3ac",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "f3b96ab1-f635-48b9-8995-26ab35aedd60",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "e25b0338-25c1-404c-8c7e-c914c9795868",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "aeb08a6f-48d9-408d-8d97-50354384ae88",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "6271bf98-e22c-4964-9cf2-ef6c752f57a2",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "af37eead-f148-4230-924f-762e92ccbdb2",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "67bea790-db6a-4120-80f1-7b79a4ded0f6",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "0f353665-ee44-4e58-a440-0e03522277d7",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "69f8547d-7ab8-40dd-bf91-4ef0532d2a5b",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "ee1542bc-90ea-41f6-adc2-3c1622a1ba95",
+  "physician_labels": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": true
+ },
+ {
+  "completion_id": "ff6345ac-5b87-4246-bd89-791e5489cb6d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "7003df2c-84f6-4247-849e-82b96674ecdf",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "d2af472c-1504-43b8-b651-ced076cbd80d",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "0adb24e6-0063-44bf-b5d8-a792652436e8",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "254e9756-9f89-446b-8e71-198ee914d56a",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "1e3e3f51-b195-4aa1-a55d-9fcee790a531",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": false,
+  "corrected": false
+ },
+ {
+  "completion_id": "f08a6de3-c6aa-4634-a86c-16684b8039ce",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "5e8c6754-a088-4bb0-9834-d3f066e7f324",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "4b12eb09-e63e-438b-83db-045fc8f5d685",
+  "physician_labels": [
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "1c323797-afcd-4130-8698-4a0bb7929592",
+  "physician_labels": [
+   true,
+   true,
+   true
+  ],
+  "literal": true,
+  "corrected": true
+ },
+ {
+  "completion_id": "ce419d77-d6b4-46a1-a04c-0f812c562451",
+  "physician_labels": [
+   true,
+   false
+  ],
+  "literal": true,
+  "corrected": true
+ }
+]
